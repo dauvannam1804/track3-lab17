@@ -27,7 +27,7 @@ uv pip install -r requirements.txt
 
 ### 2. Chạy hạ tầng (Docker)
 ```bash
-docker-compose up -d
+docker compose up -d
 ```
 
 ### 3. Cấu hình biến môi trường
