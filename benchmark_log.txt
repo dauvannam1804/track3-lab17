@@ -1,0 +1,301 @@
+=== Scenario: Profile Recall ===
+Turn 1:
+User: Chào, tôi là Nam, tôi chuyên về Python.
+Agent: Chào Nam! Rất vui được gặp bạn. Thật tuyệt khi bạn là chuyên gia về Python! Nếu bạn có bất kỳ câu hỏi nào hoặc muốn thảo luận về một dự án cụ thể, hãy cho mình biết nhé!
+
+Turn 2:
+User: Tôi thích dùng thư viện Pandas.
+Agent: Tuyệt vời, Nam! Thư viện Pandas là một công cụ rất mạnh mẽ cho việc xử lý và phân tích dữ liệu trong Python. Bạn có dự án nào đang sử dụng Pandas không, hoặc có câu hỏi cụ thể nào về nó không? Chắc chắn mình có thể giúp bạn!
+
+Turn 3:
+User: Bạn nhớ tên tôi và ngôn ngữ sở trường của tôi không?
+Agent: Có, Nam! Bạn chuyên về Python và thích sử dụng thư viện Pandas. Nếu có điều gì bạn muốn chia sẻ thêm hoặc hỏi về, đừng ngần ngại nhé!
+
+------------------------------
+
+=== Scenario: Conflict Update (Allergy Test) ===
+Turn 1:
+User: Tôi bị dị ứng với sữa bò.
+Agent: Rất tiếc khi nghe rằng bạn bị dị ứng với sữa bò. Dị ứng với sữa có thể gây ra nhiều triệu chứng không thoải mái. Bạn đã tìm hiểu về các lựa chọn thay thế cho sữa bò như sữa hạnh nhân, sữa đậu nành hay các sản phẩm từ thực vật khác chưa? Nếu bạn cần thông tin chi tiết hơn hoặc công thức nào đó không chứa sữa bò, hãy cho mình biết nhé!
+
+Turn 2:
+User: À tôi nhầm, tôi dị ứng đậu nành chứ không phải sữa bò.
+Agent: Rất tiếc khi nghe rằng bạn bị dị ứng đậu nành. Dị ứng đậu nành cũng có thể gây ra nhiều triệu chứng khó chịu. Bạn cần tìm hiểu về các lựa chọn thay thế hoặc sản phẩm nào khác không chứa đậu nành không? Nếu cần, mình có thể giúp bạn tìm hiểu thêm!
+
+Turn 3:
+User: Hãy gợi ý cho tôi một bữa tối an toàn.
+Agent: Dưới đây là một gợi ý cho bữa tối an toàn mà không chứa đậu nành hay sữa bò:
+
+**Thịt gà nướng với rau củ:**
+- **Nguyên liệu:**
+  - Ức gà
+  - Dầu ô liu
+  - Tỏi băm
+  - Các loại rau củ như bông cải xanh, cà rốt, ớt chuông
+  - Gia vị: muối, tiêu, oregano (hoặc các loại gia vị yêu thích khác)
+
+- **Cách làm:**
+  1. Ướp ức gà với dầu ô liu, tỏi băm, muối, tiêu và oregano trong khoảng 30 phút.
+  2. Nướng ức gà trong lò ở nhiệt độ 200 độ C trong khoảng 25-30 phút hoặc cho đến khi chín.
+  3. Trong khi đó, đem các loại rau củ trộn với dầu ô liu, muối và tiêu, sau đó xào hoặc nướng cho đến khi mềm.
+  4. Dọn món gà nướng ra đĩa, kèm theo rau củ đã chế biến.
+
+**Món tráng miệng:**
+- **Salad trái cây:** Chọn các loại trái cây tươi như táo, chuối, dâu, và nho, trộn đều và thưởng thức.
+
+Nếu bạn có bất kỳ yêu cầu nào khác hoặc cần tìm hiểu thêm về món ăn, hãy cho mình biết nhé!
+
+------------------------------
+
+=== Scenario: Episodic Recall (Confusion) ===
+Turn 1:
+User: Tôi đang học về decorators nhưng thấy rất bối rối.
+Agent: Decorators trong Python là một khái niệm mạnh mẽ và có thể khó hiểu lúc đầu, nhưng chúng rất hữu ích! Để giúp bạn hiểu rõ hơn, hãy xem xét một số khái niệm cơ bản:
+
+1. **Khái niệm cơ bản**: Decorators là những hàm nhận một hàm khác làm đối số và trả về một hàm mới. Chúng thường được dùng để thêm chức năng cho hàm mà không cần thay đổi mã nguồn của hàm đó.
+
+2. **Cú pháp**: Bạn có thể sử dụng ký hiệu `@` để áp dụng decorator cho một hàm. Ví dụ:
+   ```python
+   def my_decorator(func):
+       def wrapper():
+           print("Something is happening before the function is called.")
+           func()
+           print("Something is happening after the function is called.")
+       return wrapper
+
+   @my_decorator
+   def say_hello():
+       print("Hello!")
+
+   say_hello()
+   ```
+
+   Kết quả khi bạn gọi `say_hello()` sẽ in ra:
+   ```
+   Something is happening before the function is called.
+   Hello!
+   Something is happening after the function is called.
+   ```
+
+3. **Sử dụng thực tế**: Decorators có thể được sử dụng để:
+   - Thêm logging vào hàm
+   - Kiểm tra quyền truy cập (authentication) cho các hàm
+   - Đo thời gian thực thi của hàm
+
+4. **Tiếp cận dần**: Nếu bạn cảm thấy bối rối, hãy thực hành với những ví dụ đơn giản trước. Bạn có thể từ từ thêm chức năng phức tạp hơn khi đã quen thuộc với cách thức hoạt động của decorators.
+
+Nếu bạn có câu hỏi cụ thể nào hoặc cần giải thích thêm về một ví dụ nào đó, hãy cho tôi biết!
+
+Turn 2:
+User: Hôm qua tôi đã học về cái gì mà làm tôi thấy khó hiểu nhỉ?
+Agent: Hôm qua bạn đã chia sẻ rằng bạn đang học về decorators và thấy rất bối rối với khái niệm này. Nếu bạn cần thêm sự giúp đỡ hoặc có câu hỏi cụ thể về decorators, hãy cho tôi biết nhé!
+
+Turn 3:
+User: Bạn có lời khuyên nào để tôi vượt qua sự bối rối đó không?
+Agent: Dưới đây là một số lời khuyên có thể giúp bạn vượt qua sự bối rối khi học về decorators:
+
+1. **Bắt đầu từ cơ bản**: Đảm bảo bạn đã nắm vững các khái niệm cơ bản về hàm trong Python. Hiểu rõ cách thức hoạt động của hàm và cách truyền tham số sẽ giúp bạn dễ dàng hơn khi đến với decorators.
+
+2. **Tìm hiểu qua ví dụ**: Xem và thử nghiệm với các ví dụ đơn giản. Bạn có thể tự tạo một số decorator cơ bản và thực hiện việc trang trí các hàm để thấy rõ cách thức hoạt động của chúng.
+
+3. **Thực hành thường xuyên**: Viết mã là cách tốt nhất để học. Cố gắng xây dựng một số decorator của riêng bạn để thực hiện các chức năng khác nhau và xem các kết quả khác nhau.
+
+4. **Phần mềm học tập**: Sử dụng các phần mềm học Python hoặc các bài giảng trực tuyến mà có phần giải thích cặn kẽ về decorators, như Codecademy, Coursera hoặc các video trên YouTube.
+
+5. **Thảo luận với người khác**: Tham gia các cộng đồng Python trực tuyến như Reddit hoặc Stack Overflow để hỏi và thảo luận với những người khác. Bạn cũng có thể tìm một bạn học để cùng trao đổi về decorators.
+
+6. **Kiên nhẫn**: Hãy nhớ rằng việc học một khái niệm mới có thể mất thời gian. Đừng ngần ngại để quay lại và xem lại các tài liệu hoặc video, và hãy cho bản thân thời gian để hiểu và áp dụng.
+
+Nếu bạn có câu hỏi cụ thể nào trong quá trình học, mình luôn ở đây để giúp đỡ!
+
+------------------------------
+
+=== Scenario: Semantic Retrieval (Context) ===
+Turn 1:
+User: Dự án của tôi tên là 'SkyNet', dùng để quản lý drone.
+Agent: Thật tuyệt vời khi nghe về dự án 'SkyNet' của bạn! Quản lý drone là một lĩnh vực rất thú vị. Bạn đang sử dụng Python cho dự án này chứ? Nếu có bất kỳ câu hỏi nào hoặc bạn muốn chia sẻ thêm chi tiết về dự án, hãy cho mình biết nhé!
+
+Turn 2:
+User: Tuần trước tôi đã nói về dự án gì?
+Agent: Tuần trước bạn đã chia sẻ về dự án của bạn tên là 'SkyNet', dùng để quản lý drone. Nếu bạn có thêm thông tin hoặc muốn thảo luận thêm về dự án, hãy cho mình biết nhé!
+
+Turn 3:
+User: Bạn hãy tóm tắt lại mục tiêu của dự án đó.
+Agent: Mục tiêu của dự án 'SkyNet' của bạn là quản lý drone. Điều này có thể bao gồm việc giám sát và điều khiển các drone, lập kế hoạch các chuyến bay, theo dõi dữ liệu từ drone trong thời gian thực, và có thể tối ưu hóa hiệu suất của chúng. Nếu bạn có thêm chi tiết cụ thể về mục tiêu của dự án, hãy chia sẻ để mình có thể giúp tóm tắt chính xác hơn!
+
+------------------------------
+
+=== Scenario: Preference Consistency ===
+Turn 1:
+User: Tôi ghét Java vì nó quá rườm rà.
+Agent: Mình hiểu cảm giác của bạn! Java có thể có cú pháp khá phức tạp và nặng nề so với Python. Python được biết đến với cú pháp đơn giản và dễ hiểu, điều này giúp lập trình viên làm việc hiệu quả hơn. Nếu bạn muốn thảo luận thêm về sự khác biệt giữa hai ngôn ngữ này hoặc có câu hỏi cụ thể nào, hãy cho mình biết nhé!
+
+Turn 2:
+User: Tôi muốn học một ngôn ngữ mới để làm backend.
+Agent: Nếu bạn muốn học một ngôn ngữ mới để làm backend, mình gợi ý một số lựa chọn sau:
+
+1. **Node.js với JavaScript**: Đây là môi trường rất phổ biến để xây dựng ứng dụng backend. JavaScript cho phép bạn sử dụng cùng một ngôn ngữ trên cả frontend và backend.
+
+2. **Go**: Đây là một ngôn ngữ hiện đại, nhanh chóng và hỗ trợ lập trình đồng thời. Go được nhiều công ty lớn sử dụng cho dịch vụ backend của họ vì tính hiệu suất cao.
+
+3. **Ruby on Rails**: Nếu bạn muốn phát triển nhanh và dễ dàng, Ruby on Rails có thể là một lựa chọn tốt với cú pháp rõ ràng và nhiều thư viện hữu ích.
+
+4. **C# với ASP.NET**: Nếu bạn mở lòng với các công nghệ của Microsoft, C# là một ngôn ngữ mạnh mẽ cho phát triển backend, đặc biệt là khi kết hợp với ASP.NET.
+
+Bạn có muốn tìm hiểu sâu hơn về một trong số chúng không?
+
+Turn 3:
+User: Tại sao bạn không gợi ý Java cho tôi?
+Agent: Mình biết rằng bạn không thích Java vì cảm thấy nó quá rườm rà. Do đó, mình đã không gợi ý Java trong các lựa chọn cho backend. Có rất nhiều ngôn ngữ khác mà bạn có thể khám phá và phù hợp hơn với sở thích của bạn. Nếu bạn muốn biết thêm về Java hoặc có bất kỳ câu hỏi nào khác, hãy cho mình biết nhé!
+
+------------------------------
+
+=== Scenario: Long-term Fact Recall ===
+Turn 1:
+User: Tôi đang sống ở Hà Nội.
+Agent: Rất vui được biết bạn sống ở Hà Nội! Bạn có dự định gì đặc biệt ở đó không?
+
+Turn 2:
+User: Tôi vừa chuyển sang TP.HCM rồi.
+Agent: Thật tuyệt vời! Chào mừng bạn đến với TP.HCM! Bạn đã có kế hoạch gì cho cuộc sống mới ở đó chưa?
+
+Turn 3:
+User: Hiện tại tôi đang sống ở đâu?
+Agent: Hiện tại, bạn đang sống ở TP.HCM.
+
+------------------------------
+
+=== Scenario: Outcome-based Episode ===
+Turn 1:
+User: Tôi đã hoàn thành xong bài lab số 17 rồi!
+Agent: Tuyệt vời! Chúc mừng bạn đã hoàn thành bài lab số 17! Bạn có cảm thấy bài lab này dễ hơn những bài trước không? Hoặc có điều gì thú vị mà bạn đã học được từ bài lab này không?
+
+Turn 2:
+User: Dạo gần đây tôi có đạt được thành tựu gì không?
+Agent: Gần đây, bạn đã hoàn thành bài lab số 17! Đó là một thành tựu đáng kể, đặc biệt khi bạn đã từng bối rối về decorators. Có thể bạn cảm thấy tiến bộ hơn trong việc hiểu nội dung và áp dụng chúng. Bạn có muốn chia sẻ thêm về những gì bạn đã học được từ bài lab này không?
+
+Turn 3:
+User: Hãy chúc mừng tôi vì điều đó.
+Agent: Chúc mừng bạn một lần nữa vì đã hoàn thành bài lab số 17! Đây là một bước tiến lớn trong hành trình học tập của bạn, và tôi rất tự hào về bạn! Hãy tiếp tục cố gắng và khám phá thêm nhiều điều thú vị trong lĩnh vực lập trình nhé! 🎉
+
+------------------------------
+
+=== Scenario: Complex Context Utility ===
+Turn 1:
+User: Tôi dùng MacBook M1.
+Agent: Tuyệt vời! MacBook M1 có hiệu suất rất ấn tượng và là một công cụ tuyệt vời cho phát triển phần mềm. Bạn có đang phát triển dự án nào trên máy Mac của mình không? Hay bạn cần trợ giúp với bất kỳ ứng dụng hoặc công cụ nào liên quan đến MacBook M1?
+
+Turn 2:
+User: Tôi muốn cài đặt Docker.
+Agent: Để cài đặt Docker trên MacBook M1, bạn có thể làm theo các bước sau:
+
+1. **Tải Docker Desktop**:
+   - Truy cập vào trang chính thức của Docker tại [docker.com](https://www.docker.com/products/docker-desktop).
+   - Chọn phiên bản Docker Desktop cho Mac (có hỗ trợ Nvidia Chip).
+
+2. **Cài đặt Docker Desktop**:
+   - Mở tệp `.dmg` đã tải về và kéo biểu tượng Docker vào thư mục `Applications`.
+
+3. **Khởi động Docker**:
+   - Mở Docker từ thư mục `Applications`.
+   - Khi Docker khởi động lần đầu tiên, bạn sẽ thấy biểu tượng Docker trong thanh menu (trên cùng bên phải màn hình), cho biết rằng Docker đã sẵn sàng để sử dụng.
+
+4. **Kiểm tra Cài đặt**:
+   - Mở Terminal và chạy lệnh sau để kiểm tra xem Docker đã được cài đặt thành công chưa:
+     ```bash
+     docker --version
+     ```
+   - Nếu bạn thấy phiên bản Docker được hiển thị, có nghĩa là bạn đã cài đặt thành công.
+
+5. **Cài đặt thêm** (tuỳ chọn):
+   - Nếu bạn muốn sử dụng Docker Compose (công cụ giúp quản lý nhiều container), bạn có thể cài đặt nó theo hướng dẫn trên trang tài liệu Docker.
+
+Nếu bạn gặp bất kỳ vấn đề nào trong quá trình cài đặt, hãy cho tôi biết để tôi có thể giúp bạn khắc phục!
+
+Turn 3:
+User: Có lưu ý gì đặc biệt cho thiết bị của tôi không?
+Agent: Có một số lưu ý đặc biệt khi cài đặt và sử dụng Docker trên MacBook M1 (Apple Silicon):
+
+1. **Phiên bản Docker cho ARM**: 
+   - Đảm bảo rằng bạn tải phiên bản Docker Desktop được tối ưu hóa cho chip ARM (M1). Docker đã phát hành phiên bản hỗ trợ cho các thiết bị ARM, nên hãy chắc chắn bạn đang sử dụng phiên bản này.
+
+2. **Hình ảnh Docker**:
+   - Khi kéo các hình ảnh Docker (Docker images), hãy chú ý đến kiến trúc của hình ảnh đó. Nhiều hình ảnh được xây dựng cho kiến trúc x86, và có thể không chạy đúng trên M1. Hãy tìm các hình ảnh được xây dựng cho ARM hoặc hình ảnh đa kiến trúc.
+
+3. **Chạy ứng dụng container**:
+   - Những ứng dụng yêu cầu phần mềm hoặc thư viện không tương thích với kiến trúc ARM có thể không chạy tốt. Bạn có thể thử sử dụng chế độ "emulation" thông qua `Rosetta` để chạy các ứng dụng x86 trên M1, nhưng điều này có thể không phải lúc nào cũng khả thi.
+
+4. **Cập nhật Docker**:
+   - Đảm bảo bạn thường xuyên cập nhật Docker Desktop để nhận được những cải tiến và sửa lỗi mới nhất, nhất là khi làm việc với thiết bị M1.
+
+5. **Tài nguyên hệ thống**:
+   - Docker có thể tiêu tốn tài nguyên hệ thống, vì vậy hãy theo dõi CPU và RAM khi chạy nhiều container, đặc biệt trên thiết bị có tài nguyên hạn chế như MacBook M1.
+
+Nếu bạn có bất kỳ câu hỏi nào khác hoặc cần trợ giúp, hãy cho tôi biết!
+
+------------------------------
+
+=== Scenario: Token Trimming Test ===
+Turn 1:
+User: Câu 1
+Agent: Có vẻ như bạn đang muốn hỏi về câu hỏi cụ thể nào đó. Bạn có thể cho biết chi tiết hơn về "Câu 1" mà bạn đang đề cập không?
+
+Turn 2:
+User: Câu 2
+Agent: Bạn có thể cung cấp một chút thông tin chi tiết hơn về "Câu 2" mà bạn đang muốn hỏi không? Tôi sẵn sàng giúp đỡ!
+
+Turn 3:
+User: Câu 3
+Agent: Bạn có thể cho tôi biết thêm chi tiết về "Câu 3" mà bạn đang muốn hỏi không? Tôi rất sẵn lòng giúp đỡ bạn!
+
+Turn 4:
+User: Câu 4
+Agent: Có vẻ như bạn đang muốn hỏi về câu hỏi cụ thể nào đó. Bạn có thể cho biết chi tiết hơn về "Câu 4" mà bạn đang đề cập không?
+
+Turn 5:
+User: Câu 5
+Agent: Bạn có thể cho tôi biết thêm chi tiết về "Câu 5" mà bạn đang muốn hỏi không? Tôi rất sẵn lòng hỗ trợ bạn!
+
+Turn 6:
+User: Câu 6
+Agent: Bạn có thể cung cấp thêm thông tin chi tiết về "Câu 6" mà bạn đang muốn hỏi không? Tôi ở đây để giúp đỡ bạn!
+
+Turn 7:
+User: Câu 7
+Agent: Bạn có thể cho tôi biết thêm chi tiết về "Câu 7" mà bạn đang muốn hỏi không? Tôi rất sẵn lòng hỗ trợ bạn!
+
+Turn 8:
+User: Câu 8
+Agent: Bạn có thể cho tôi biết thêm chi tiết về "Câu 8" mà bạn đang muốn hỏi không? Tôi rất sẵn lòng giúp đỡ bạn!
+
+Turn 9:
+User: Câu 9
+Agent: Bạn có thể cho tôi biết thêm chi tiết về "Câu 9" mà bạn đang muốn hỏi không? Tôi rất sẵn lòng hỗ trợ bạn!
+
+Turn 10:
+User: Câu 10
+Agent: Bạn có thể cho tôi biết thêm chi tiết về "Câu 10" mà bạn đang muốn hỏi không? Tôi rất sẵn lòng giúp đỡ bạn!
+
+Turn 11:
+User: Bạn còn nhớ câu 1 tôi nói gì không?
+Agent: Có, bạn đã bắt đầu một chuỗi câu hỏi với "Câu 1" nhưng chưa cung cấp chi tiết cụ thể nào. Nếu bạn có câu hỏi hoặc nội dung cụ thể cho "Câu 1", vui lòng chia sẻ để tôi có thể hỗ trợ bạn tốt hơn!
+
+------------------------------
+
+=== Scenario: Full Stack Synthesis ===
+Turn 1:
+User: Tôi thích Python, ghét Java, đang ở HCM, và vừa xong Lab 17.
+Agent: Chào Nam! Thật tuyệt khi bạn vừa hoàn thành bài lab số 17! Bạn đã học được gì từ bài lab này? Có điều gì bạn muốn chia sẻ về trải nghiệm của mình không? Nếu bạn có bất kỳ câu hỏi nào về Python hay muốn thảo luận về dự án SkyNet của mình, hãy cho mình biết nhé!
+
+Turn 2:
+User: Hãy tóm tắt tất cả những gì bạn biết về tôi.
+Agent: Dựa trên thông tin bạn đã chia sẻ, đây là tóm tắt về bạn:
+
+- Bạn thích ngôn ngữ lập trình Python.
+- Bạn ghét Java.
+- Bạn đang sống tại Hồ Chí Minh.
+- Bạn vừa hoàn thành bài lab số 17.
+
+Nếu có điều gì khác bạn muốn thêm vào hoặc chỉnh sửa, hãy cho mình biết nhé!
+
+------------------------------

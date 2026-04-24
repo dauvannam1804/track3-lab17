@@ -1,0 +1,27 @@
+[
+    {
+        "timestamp": "2026-04-24T11:38:13.876434",
+        "user_id": "user_123",
+        "event": "Tôi đang học về async/await trong Python nhưng thấy nó bối rối quá, không hiểu luồng chạy thế nào."
+    },
+    {
+        "timestamp": "2026-04-24T11:51:21.486166",
+        "user_id": "bench_user_final",
+        "event": "Tôi đang học về decorators nhưng thấy rất bối rối."
+    },
+    {
+        "timestamp": "2026-04-24T11:51:51.488197",
+        "user_id": "bench_user_final",
+        "event": "Bạn có lời khuyên nào để tôi vượt qua sự bối rối đó không?"
+    },
+    {
+        "timestamp": "2026-04-24T11:53:55.815753",
+        "user_id": "bench_user_final",
+        "event": "Tôi đã hoàn thành xong bài lab số 17 rồi!"
+    },
+    {
+        "timestamp": "2026-04-24T11:57:59.012583",
+        "user_id": "bench_user_final",
+        "event": "Tôi thích Python, ghét Java, đang ở HCM, và vừa xong Lab 17."
+    }
+]
