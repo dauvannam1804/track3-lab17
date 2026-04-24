@@ -1,0 +1,10 @@
+langchain
+langchain-openai
+langgraph
+redis
+chromadb
+pydantic
+python-dotenv
+pytest
+pandas
+tabulate
